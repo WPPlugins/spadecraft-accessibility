@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Spadecraft Accessibility
  * Description:       A reading-options button for your visitors: quick profiles (Low vision, Dyslexia, Motion, Focus), high contrast, readable font, text spacing, underline links, reading guide, left-align, pause motion and text size. No tracking, no cookies, no outside calls.
- * Version:           1.0.4
+ * Version:           1.0.5
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Teevee the Marketer at Rockstar.Marketing
@@ -15,7 +15,7 @@
  * - Front end: one CSS file, one small inline script in <head> (fixed code, no settings in it), one JS file. The settings are passed
  *   with wp_json_encode and checked again in the browser. Visitor choices live only in the visitor's browser (localStorage "sca").
  * - No AJAX, no REST routes, no front-end forms, no database writes from visitors, no cookies, no remote requests (the font ships inside).
- * - Settings page: Settings > Spadecraft Accessibility, admins only (manage_options), saved through the WordPress Settings API (nonce + capability
+ * - Settings page: Tools > Accessibility, admins only (manage_options), saved through the WordPress Settings API (nonce + capability
  *   checked by WordPress), every field sanitized in spadecraft_accessibility_sanitize().
  */
 
@@ -115,7 +115,7 @@ add_action( 'wp_enqueue_scripts', function () {
 
 // Brand colors on this plugin's settings page only.
 add_action( 'admin_enqueue_scripts', function ( $hook ) {
-	if ( 'settings_page_spadecraft-accessibility' !== $hook ) {
+	if ( 'tools_page_spadecraft-accessibility' !== $hook ) {
 		return;
 	}
 	wp_register_style( 'sca-admin', false, array(), SPADECRAFT_ACCESSIBILITY_VER );
@@ -136,11 +136,11 @@ add_action( 'admin_init', function () {
 } );
 
 add_action( 'admin_menu', function () {
-	add_options_page( __( 'Spadecraft Accessibility', 'spadecraft-accessibility' ), __( 'Spadecraft Accessibility', 'spadecraft-accessibility' ), 'manage_options', 'spadecraft-accessibility', 'spadecraft_accessibility_page' );
+	add_management_page( __( 'Spadecraft Accessibility', 'spadecraft-accessibility' ), __( 'Accessibility', 'spadecraft-accessibility' ), 'manage_options', 'spadecraft-accessibility', 'spadecraft_accessibility_page' );
 } );
 
 add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), function ( $links ) {
-	array_unshift( $links, '<a href="' . esc_url( admin_url( 'options-general.php?page=spadecraft-accessibility' ) ) . '">' . esc_html__( 'Settings', 'spadecraft-accessibility' ) . '</a>' );
+	array_unshift( $links, '<a href="' . esc_url( admin_url( 'tools.php?page=spadecraft-accessibility' ) ) . '">' . esc_html__( 'Settings', 'spadecraft-accessibility' ) . '</a>' );
 	return $links;
 } );
 
@@ -167,6 +167,7 @@ function spadecraft_accessibility_page() {
 	?>
 	<div class="wrap sca-wrap">
 		<h1><?php esc_html_e( 'Spadecraft Accessibility', 'spadecraft-accessibility' ); ?></h1>
+		<?php settings_errors(); // Tools pages do not print "Settings saved." on their own. ?>
 		<div class="sca-strip" aria-hidden="true"><i style="background:#1F3A5F"></i><i style="background:#F2B632"></i><i style="background:#B9472F"></i><i style="background:#F4A6B7"></i><i style="background:#1B6B5F"></i><i style="background:#FFC93C"></i></div>
 		<p><?php esc_html_e( 'A reading-options button for your visitors. Their choices stay in their own browser. Nothing is tracked.', 'spadecraft-accessibility' ); ?></p>
 		<form method="post" action="options.php">

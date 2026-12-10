@@ -1,4 +1,4 @@
-/*! Spadecraft Accessibility 1.0.4 | GPL-2.0-or-later | No tracking, no cookies: choices stay in the visitor's own browser (localStorage "sca"). */
+/*! Spadecraft Accessibility 1.0.5 | GPL-2.0-or-later | No tracking, no cookies: choices stay in the visitor's own browser (localStorage "sca"). */
 (function(){
   'use strict';
   if(window.__scaLoaded)return;window.__scaLoaded=1;

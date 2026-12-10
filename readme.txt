@@ -4,7 +4,7 @@ Tags: accessibility, a11y, dyslexia, contrast, font size
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -60,7 +60,7 @@ Made with love by Teevee the Marketer at Rockstar.Marketing.
 == Installation ==
 
 1. In WordPress, go to Plugins > Add New, search for "Spadecraft Accessibility", then Install Now and Activate.
-2. Go to Settings > Spadecraft Accessibility to pick the side, the button color and your statement link.
+2. Go to Tools > Accessibility to pick the side, the button color and your statement link.
 
 == Frequently Asked Questions ==
 
@@ -97,6 +97,9 @@ Made with love by Teevee the Marketer at Rockstar.Marketing: https://rockstar.ma
 Atkinson Hyperlegible by the Braille Institute of America, SIL Open Font License 1.1 (assets/fonts/OFL.txt).
 
 == Changelog ==
+
+= 1.0.5 =
+* The settings page moved to Tools > Accessibility (out of the Settings menu).
 
 = 1.0.4 =
 * Settings page in the Spadecraft colors.
