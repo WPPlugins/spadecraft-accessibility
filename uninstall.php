@@ -1,0 +1,6 @@
+<?php
+// Removes the plugin's one setting when the plugin is deleted. Visitors' choices live in their own browsers, nothing else to clean.
+if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
+	exit;
+}
+delete_option( 'spadecraft_accessibility' );

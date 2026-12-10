@@ -1,0 +1,26 @@
+/* Spadecraft Accessibility 1.0.4 */
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ah-400.woff2) format('woff2')}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/ah-400i.woff2) format('woff2')}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/ah-700.woff2) format('woff2')}
+.sca-skip{position:absolute;left:12px;top:-90px;z-index:2147483646;background:#1B1A17;color:#fff!important;border-radius:0 0 12px 12px;padding:10px 16px;font:700 15px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;text-decoration:none}
+.sca-skip:focus{top:0}
+html.sca-focus a:focus-visible,html.sca-focus button:focus-visible,html.sca-focus input:focus-visible,html.sca-focus select:focus-visible,html.sca-focus textarea:focus-visible,html.sca-focus summary:focus-visible,html.sca-focus [tabindex]:focus-visible{outline:3px solid var(--sca-ring,#1F3A5F)!important;outline-offset:3px!important}
+html.sca-sz1 body>:not(#sca-root){zoom:1.15}html.sca-sz2 body>:not(#sca-root){zoom:1.3}
+html.sca-rf body *:not(#sca-root):not(i):not([class*="icon"]):not([class*="fa-"]):not(code):not(pre):not(kbd){font-family:'Atkinson Hyperlegible',Verdana,Arial,sans-serif!important}
+html.sca-still *,html.sca-still *::before,html.sca-still *::after{animation-duration:.001s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.001s!important;transition-delay:0s!important;scroll-behavior:auto!important}
+html.sca-sp body *:not(#sca-root){letter-spacing:.06em!important;word-spacing:.16em!important}
+html.sca-sp body :is(p,li,blockquote,dd,td,figcaption,label,small,span){line-height:1.9!important}
+html.sca-sp body p{margin-bottom:1.4em!important}
+html.sca-ul body a:not([class*="button"]):not([class*="btn"]){text-decoration:underline!important;text-decoration-thickness:2px!important;text-underline-offset:3px!important}
+html.sca-la body *:not(#sca-root){text-align:left!important}
+html.sca-hc,html.sca-hc body{background:#000!important}
+html.sca-hc body *:not(#sca-root):not(img):not(video):not(iframe):not(svg):not(svg *):not(canvas):not(picture){background-color:transparent!important;color:#fff!important;border-color:#fff!important;box-shadow:none!important;text-shadow:none!important}
+html.sca-hc body *:not(#sca-root):not(img):not([style*="url("]){background-image:none!important}
+html.sca-hc.sca-hc body :is(header,nav,footer,dialog,[role=dialog],[role=menu],details,ul ul,.sub-menu,[class*="dropdown"],[class*="card"],input,textarea,select,button):not(#sca-root){background-color:#000!important}
+html.sca-hc.sca-hc body a:not(#sca-root),html.sca-hc.sca-hc body a *:not(#sca-root){color:#FFE600!important}
+html.sca-hc.sca-hc body a:not(#sca-root){text-decoration:underline!important;text-decoration-thickness:2px!important}
+html.sca-hc.sca-hc body button:not(#sca-root),html.sca-hc.sca-hc body input[type=submit]:not(#sca-root),html.sca-hc.sca-hc body input[type=button]:not(#sca-root),html.sca-hc.sca-hc body [class*="button"]:not(#sca-root),html.sca-hc.sca-hc body [class*="btn"]:not(#sca-root){border:2px solid #FFE600!important;color:#FFE600!important}
+html.sca-hc.sca-hc body input:not(#sca-root),html.sca-hc.sca-hc body textarea:not(#sca-root),html.sca-hc.sca-hc body select:not(#sca-root){border:2px solid #fff!important}
+html.sca-hc.sca-hc body [class*="burger"] *:not(#sca-root),html.sca-hc.sca-hc body [class*="menu-toggle"] span:not(#sca-root),html.sca-hc.sca-hc body [class*="bun"]:not(#sca-root){background-color:#FFE600!important}
+html.sca-hc ::placeholder{color:#ccc!important}
+html.sca-hc.sca-focus a:focus-visible,html.sca-hc.sca-focus button:focus-visible,html.sca-hc.sca-focus input:focus-visible{outline-color:#FFE600!important}
